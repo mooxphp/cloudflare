@@ -19,8 +19,8 @@
     ],
     "require": {
         "guzzlehttp/guzzle": "^7.0|^8.0",
-        "moox/cache": "5.3.2",
-        "moox/core": "5.3.2"
+        "moox/cache": "5.3.3",
+        "moox/core": "5.3.3"
     },
     "autoload": {
         "psr-4": {
@@ -34,12 +34,12 @@
             ]
         },
         "moox": {
-            "stability": "dev"
+            "stability": "stable"
         }
     },
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.2"
+        "moox/devtools": "5.3.3"
     },
     "config": {
         "allow-plugins": {
